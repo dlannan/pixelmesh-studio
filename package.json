@@ -1,0 +1,17 @@
+{
+  "name": "pixelmesh-studio-desktop",
+  "version": "1.0.0",
+  "description": "PixelMesh Studio - Real-time 3D GLTF/GLB viewer with per-part pixel art shaders and sprite animation export.",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}
